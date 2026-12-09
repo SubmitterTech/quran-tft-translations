@@ -209,9 +209,37 @@ transifex_api.setup(auth=api_token)
 _sdk_request = transifex_api.request
 
 
+def drop_empty_relationships(response_body):
+    """Turn every relationship that reads {"data": null} into a plain null.
+
+    JSON:API allows an empty to-one relationship to be sent as {"data": null}, and Transifex
+    does so at times. The SDK's list code (jsonapi/collections.py, _evaluate) takes "data" to be
+    an object and fails with "'NoneType' object is not subscriptable" on such a reply. That
+    failure is not passing, so retrying does not help: on 2026-12-08 it stopped every pull
+    while one project in the organization had such a relationship. A plain null means the same
+    thing and the SDK skips it, both in lists and for single objects.
+    """
+    if not isinstance(response_body, dict):
+        return response_body
+    for section in ('data', 'included'):
+        items = response_body.get(section)
+        if isinstance(items, dict):
+            items = [items]
+        if not isinstance(items, list):
+            continue
+        for item in items:
+            relationships = item.get('relationships') if isinstance(item, dict) else None
+            if not isinstance(relationships, dict):
+                continue
+            for name, relationship in relationships.items():
+                if isinstance(relationship, dict) and 'data' in relationship and relationship['data'] is None:
+                    relationships[name] = None
+    return response_body
+
+
 def request_with_timeout(*request_args, **request_kwargs):
     request_kwargs.setdefault('timeout', (10, args.api_timeout))
-    return _sdk_request(*request_args, **request_kwargs)
+    return drop_empty_relationships(_sdk_request(*request_args, **request_kwargs))
 
 
 transifex_api.request = request_with_timeout
@@ -315,9 +343,10 @@ if args.lang:
         sys.exit(1)
     language_codes = args.lang
 
-# Fetch organization and project
-organization = with_retries('organization', lambda: transifex_api.Organization.get(slug=organization_slug))
-project = with_retries('project', lambda: organization.fetch('projects').get(slug=project_slug))
+# Fetch the project by its ID. Listing the organization's projects to find it would make the
+# pull depend on every other project in the organization too.
+project_id = f'o:{organization_slug}:p:{project_slug}'
+project = with_retries('project', lambda: transifex_api.Project.get(id=project_id))
 
 # Base path for saving translations. Git runs in the repository root, not where the script was
 # started from, so a relative --output-dir is pinned down here.
@@ -716,7 +745,9 @@ for language_code in language_codes:
         step = f"{language_code}/{resource_slug}"
 
         # Fetch the resource
-        resource = with_retries(step, lambda: project.fetch('resources').get(slug=resource_slug))
+        resource = with_retries(
+            step, lambda: transifex_api.Resource.get(id=f'{project_id}:r:{resource_slug}')
+        )
 
         # Start the async export, poll until it is ready, and then download the file.
         # A retry starts a new export: one that failed or never finished is not waited on again.
