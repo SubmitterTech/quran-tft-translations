@@ -124,7 +124,7 @@
                     "18": "Taub, stumm und blind; sie versäumen es, zurückzukehren.",
                     "19": "Ein anderes Beispiel: ein Regensturm vom Himmel, in dem es Dunkelheit, Donner und Blitz gibt. Sie stecken ihre Finger in ihre Ohren, um dem Tod zu entrinnen. GOTT ist Sich der Ungläubigen völlig bewusst.",
                     "20": "Der Blitz entreißt ihnen beinahe ihr Augenlicht. Wenn er für sie aufleuchtet, bewegen sie sich vorwärts, und wenn es dunkel wird, stehen sie still. Wenn GOTT will, kann Er* ihnen ihr Gehör und ihr Augenlicht wegnehmen. GOTT ist Allgewaltig.",
-                    "21": "O ihr Menschen, betet nur euren Herrn an—den Einen, der euch und diejenigen vor euch erschuf—dass ihr errettet werden könnt.",
+                    "21": "O ihr Menschen, betet nur euren Herrn an—den Einen, der euch und diejenigen vor euch erschuf—damit ihr errettet werden könnt.",
                     "22": "Der Eine, der die Erde für euch bewohnbar und den Himmel zu einer Struktur machte. Er sendet vom Himmel Wasser herab, um alle Arten von Früchten für euren Lebensunterhalt hervorzubringen. Ihr sollt keine Götzen aufstellen, die mit GOTT rivalisieren, nun da ihr wisst.",
                     "23": "Wenn ihr irgendeinen Zweifel hinsichtlich dessen habt, was wir unserem Diener offenbarten,* dann bringt eine Sure wie diese hervor, und ruft eure eigenen Zeugen gegen GOTT auf, wenn ihr wahrhaftig seid.",
                     "24": "Wenn ihr dies nicht tun könnt—und ihr könnt dies nie tun—dann hütet euch vor dem Höllenfeuer, dessen Brennstoff Menschen und Steine sind; es erwartet die Ungläubigen."
@@ -201,7 +201,7 @@
                     "45": "Ihr sollt Hilfe durch Standhaftigkeit und die Kontaktgebete (Salat) suchen. Dies ist in der Tat schwierig, doch nicht so für die Ehrfürchtigen,",
                     "46": "die glauben, dass sie ihrem Herrn begegnen werden; dass sie zu Ihm endgültig zurückkehren.",
                     "47": "O Kinder Israels, erinnert euch an Meine Gunst, die Ich euch verlieh, und dass Ich euch mehr segnete als irgendein anderes Volk.",
-                    "48": "Hütet euch vor dem Tag, an dem keine Seele einer anderen Seele von Nutzen sein kann, keine Fürsprache angenommen wird, kein Lösegeld gezahlt werden kann, noch kann irgendjemandem geholfen werden."
+                    "48": "Hütet euch vor dem Tag, an dem keine Seele einer anderen Seele von Nutzen sein kann, keine Fürsprache angenommen wird, kein Lösegeld gezahlt werden kann, noch irgendjemandem geholfen werden kann."
                 },
                 "titles": {
                     "37": "Bestimmte Wörter* ",
@@ -226,11 +226,11 @@
                     "49": "Gedenkt, dass wir euch vor den Leuten des Pharao retteten, die euch die schlimmste Verfolgung zufügten, wobei sie eure Söhne töteten und eure Töchter verschonten. Das war eine harte Prüfung von eurem Herrn.",
                     "50": "Gedenkt, dass wir das Meer für euch teilten; wir retteten euch und ertränkten die Leute Pharaos vor euren Augen.",
                     "51": "Doch als wir Moses für vierzig Nächte herbeiriefen, betetet ihr in seiner Abwesenheit das Kalb an, und wurdet boshaft.*",
-                    "52": "Dennoch verziehen wir euch danach, dass ihr dankbar sein könnt.",
-                    "53": "Gedenkt, dass wir Moses die Schrift und das Gesetzbuch gaben, dass ihr rechtgeleitet werden könnt.",
+                    "52": "Dennoch verziehen wir euch danach, damit ihr dankbar sein könnt.",
+                    "53": "Gedenkt, dass wir Moses die Schrift und das Gesetzbuch gaben, damit ihr rechtgeleitet werden könnt.",
                     "54": "Gedenkt, dass Moses zu seinem Volk sagte: „O mein Volk, ihr habt euren Seelen durch das Anbeten des Kalbes Unrecht zugefügt. Ihr müsst reumütig zu eurem Schöpfer umkehren. Ihr sollt eure Egos töten. Das ist besser für euch in den Augen eures Schöpfers.“ Er erlöste euch tatsächlich. Er ist der Erlöser, der Barmherzigste.",
                     "55": "Gedenkt, dass ihr sagtet: „O Moses, wir werden nicht glauben, es sei denn, wir sehen GOTT leibhaftig.“ Infolgedessen traf euch der Blitz, während ihr schautet.",
-                    "56": "Wir erweckten euch dann wieder zum Leben, nachdem ihr gestorben wart, dass ihr dankbar sein könnt.",
+                    "56": "Wir erweckten euch dann wieder zum Leben, nachdem ihr gestorben wart, damit ihr dankbar sein könnt.",
                     "57": "Wir beschatteten euch mit Wolken (in Sinai), und sandten euch Manna und Wachteln hinab: „Esst von den guten Dingen, die wir für euch bereitstellten.“ Sie schadeten nicht uns (durch ihre Auflehnung); sie schadeten nur ihren eigenen Seelen.",
                     "58": "Gedenkt, dass wir sagten: „Betretet diese Stadt, in der ihr so viele Versorgungen finden werdet, wie ihr wollt. Tretet einfach demütig durch das Tor und behandelt die Menschen freundlich. Wir werden dann eure Sünden vergeben und den Lohn für die Frommen erhöhen.“",
                     "59": "Doch die Boshaften unter ihnen führten andere Befehle als die ihnen gegebenen Befehle aus. Folglich sandten wir wegen ihrer Bosheit Verdammnis vom Himmel auf die Übertretenden herab.",
@@ -295,8 +295,8 @@
             "2": {
                 "verses": {
                     "72": "Ihr hattet eine Person getötet, dann wurdet ihr untereinander uneinig. GOTT sollte entlarven, was ihr zu verbergen versuchtet.",
-                    "73": "Wir sagten: „Schlagt (das Opfer) mit einem Teil (der Färse).“ Das war, als GOTT das Opfer wieder zum Leben brachte, und euch Seine Zeichen zeigte, dass ihr verstehen könnt.",
-                    "74": "Dennoch verhärteten sich eure Herzen wie Felsen, oder sogar härter. Denn es gibt Felsen, aus denen Flüsse hervorsprudeln. Andere brechen auf und geben sanfte Bäche frei, und andere Felsen schrecken aus Ehrfurcht vor GOTT zurück. GOTT ist niemals irgendeiner Sache unkundig, die ihr tut.",
+                    "73": "Wir sagten: „Schlagt (das Opfer) mit einem Teil (der Färse).“ Das war, als GOTT das Opfer wieder zum Leben brachte und euch Seine Zeichen zeigte, damit ihr verstehen könnt.",
+                    "74": "Trotzdem verhärteten sich eure Herzen wie Felsen oder sogar härter. Denn es gibt Felsen, aus denen Flüsse hervorsprudeln. Andere brechen auf und geben sanfte Bäche frei, und andere Felsen schrecken aus Ehrfurcht vor GOTT zurück. GOTT ist niemals irgendeiner Sache unkundig, die ihr tut.",
                     "75": "Erwartet ihr von ihnen, dass sie glauben, wie ihr glaubt, wo doch einige von ihnen das Wort GOTT’es zu hören pflegten, es dann verzerrten, mit vollem Verständnis hierüber, und absichtlich?",
                     "76": "Und wenn sie den Gläubigen begegnen, sagen sie: „Wir glauben“, doch wenn sie miteinander zusammenkommen, sagen sie: „Teilt (den Gläubigen) nicht die Information mit, die euch von GOTT gegeben wurde, damit ihr ihnen nicht eine Stütze für ihr Argument hinsichtlich eures Herrn bereitstellt. Versteht ihr nicht?“",
                     "77": "Wissen sie nicht, dass GOTT alles weiß, was sie verbergen, und alles, was sie offenlegen?",
@@ -502,8 +502,8 @@
                     "139": "Sag: „Streitet ihr mit uns über GOTT, wo Er doch unser Herr und euer Herr ist? Wir sind für unsere Taten verantwortlich, und ihr seid für eure Taten verantwortlich. Ihm allein sind wir hingebungsvoll.“ ",
                     "140": "Sagt ihr, dass Abraham, Ismail, Isaak, Jakob und die Erzväter jüdisch oder christlich waren? Sag: „Wisst ihr es besser als GOTT? Wer ist böser als einer, der eine Bezeugung verbirgt, die er von GOTT gelernt hat? GOTT ist niemals unkundig über irgendetwas, was ihr tut.“",
                     "141": "Das war eine Gemeinschaft aus der Vergangenheit. Sie sind verantwortlich für das, was sie erworben haben, und ihr seid verantwortlich für das, was ihr erworben habt. Ihr seid für nichts rechenschaftspflichtig, was sie taten.",
-                    "142": "Die Toren unter den Menschen würden sagen: „Warum änderten sie die Richtung ihrer Qibla?“ Sag: „GOTT gehören der Osten und der Westen; Er leitet recht, wer auch immer will, auf einem geraden Weg.“*",
-                    "143": "Somit machten wir euch zu einer unparteiischen Gemeinschaft, dass ihr als Zeugen unter den Menschen dienen könnt, und der Gesandte als Zeuge unter euch dient. Wir änderten die Richtung eurer ursprünglichen Qibla nur, um diejenigen unter euch, die dem Gesandten bereitwillig folgen, von denjenigen zu unterscheiden, die auf ihren Fersen umkehren würden. Es war eine schwierige Prüfung, aber nicht für diejenigen, die von GOTT rechtgeleitet sind. GOTT lässt eure Anbetung niemals verlorengehen. GOTT ist den Menschen gegenüber Mitfühlend, der Barmherzigste.",
+                    "142": "Die Toren unter den Menschen würden sagen: „Warum änderten sie die Richtung ihrer Qibla?“* Sag: „GOTT gehören der Osten und der Westen; Er leitet recht, wer auch immer will, auf einem geraden Weg.“",
+                    "143": "Somit machten wir euch zu einer unparteiischen Gemeinschaft, damit ihr als Zeugen unter den Menschen dienen könnt und der Gesandte als Zeuge unter euch dient. Wir änderten die Richtung eurer ursprünglichen Qibla nur, um diejenigen unter euch, die dem Gesandten bereitwillig folgen, von denjenigen zu unterscheiden, die auf ihren Fersen umkehren würden. Es war eine schwierige Prüfung, aber nicht für diejenigen, die von GOTT rechtgeleitet sind. GOTT lässt eure Anbetung niemals verlorengehen. GOTT ist den Menschen gegenüber Mitfühlend, der Barmherzigste.",
                     "144": "Wir haben dich gesehen, wie du dein Gesicht zum Himmel umherwendest (nach der richtigen Richtung suchend). Wir weisen dir nun eine Qibla zu, die dir gefällt. Fortan sollst du dein Gesicht zur Heiligen Masdschid wenden. Wo auch immer ihr sein mögt, ihr alle sollt eure Gesichter zu ihr wenden. Diejenigen, die die vorherige Schrift erhielten, wissen, dass dies die Wahrheit von ihrem Herrn ist. GOTT ist niemals unkundig über irgendetwas, was sie tun.",
                     "145": "Selbst wenn du den Gefolgsleuten der Schrift jede Art von Wunder zeigst, werden sie deiner Qibla nicht folgen. Noch sollst du ihrer Qibla folgen. Sie folgen nicht einmal der Qibla des jeweils anderen. Wenn du dich ihren Wünschen fügst, nach dem Wissen, das zu dir gekommen ist, wirst du zu den Übertretenden gehören.",
                     "146": "Diejenigen, die die Schrift erhielten, erkennen die Wahrheit hierin, wie sie ihre eigenen Kinder erkennen. Dennoch verbergen einige von ihnen die Wahrheit wissentlich.",
@@ -611,7 +611,7 @@
                     "176": "Dies ist deshalb, weil GOTT diese Schrift, die die Wahrheit trägt, offenbart hat, und diejenigen, die die Schrift bestreiten, die eifrigsten Gegner sind.",
                     "177": "Rechtschaffenheit ist nicht das Zuwenden eurer Gesichter nach Osten oder Westen. Rechtschaffen sind diejenigen, die an GOTT, den Jüngsten Tag, die Engel, die Schrift, und die Propheten glauben; und sie geben das Geld, stillvergnügt, den Verwandten, den Waisen, den Bedürftigen, dem reisenden Fremdling, den Bettlern, und zur Befreiung der Sklaven; und sie halten die Kontaktgebete (Salat) ein und geben die Pflichtabgabe (Zakat); und sie halten ihr Wort, immer wenn sie ein Versprechen abgeben; und sie harren standhaft aus im Angesicht von Verfolgung, Härte, und Krieg. Diese sind die Wahrhaftigen; diese sind die Rechtschaffenen.",
                     "178": "O ihr, die ihr glaubt, Gleichwertigkeit ist das Gesetz, das euch verordnet ist, beim Umgang mit Mord—der Freie für den Freien, der Sklave für den Sklaven, die Frau für die Frau. Wenn einem von den Angehörigen des Opfers verziehen wird, ist eine wertschätzende Antwort angebracht, und eine gerechte Entschädigung soll gezahlt werden. Dies ist eine Erleichterung von eurem Herrn und Barmherzigkeit. Jeder, der darüber hinaus übertritt, zieht eine schmerzhafte Strafe auf sich.",
-                    "179": "Gleichwertigkeit ist ein lebensrettendes Gesetz für euch, O ihr, die ihr Intelligenz besitzt, dass ihr rechtschaffen sein könnt.",
+                    "179": "Gleichwertigkeit ist ein lebensrettendes Gesetz für euch, O ihr, die ihr Intelligenz besitzt, damit ihr rechtschaffen sein könnt.",
                     "180": "Es ist verordnet, dass ihr, wenn der Tod naht, ein Testament zum Nutzen der Eltern und Verwandten schreiben sollt, auf gerechte Weise. Dies ist eine den Rechtschaffenen obliegende Pflicht.",
                     "181": "Wenn jemand ein Testament abändert, das er gehört hatte, befällt die Sünde der Abänderung diejenigen, die für eine solche Abänderung verantwortlich sind. GOTT ist der Hörende, der Wissende.",
                     "182": "Wenn einer schweres Unrecht oder Parteilichkeit seitens eines Erblassers sieht, und korrigierende Maßnahmen ergreift, um die Gerechtigkeit im Testament wiederherzustellen, begeht er keine Sünde. GOTT ist der Vergebende, der Barmherzigste."
@@ -770,8 +770,8 @@
         "sura": {
             "2": {
                 "verses": {
-                    "219": "Sie fragen dich nach Rauschmitteln und Glücksspiel: Sag: „In ihnen gibt es eine schwere Sünde und einige Nutzen für die Menschen. Aber ihre Sündhaftigkeit überwiegt bei weitem ihren Nutzen.“ Sie fragen dich auch, was als wohltätige Gabe zu geben ist: Sag: „Den Überschuss.“ GOTT verdeutlicht somit die Offenbarungen für euch, dass ihr nachsinnen könnt,",
-                    "220": "über dieses Leben und das Jenseits. Und sie fragen dich nach den Waisen: sag: „Sie als rechtschaffene Personen aufzuziehen ist das Beste, was ihr für sie tun könnt. Wenn ihr ihren Besitz mit eurem Besitz vermischt, sollt ihr sie wie Familienangehörige behandeln.“ GOTT kennt die Rechtschaffenen und die Boshaften. Hätte GOTT gewollt, hätte Er euch härtere Regeln auferlegen können. GOTT ist der Allmächtige, der Allweise.",
+                    "219": "Sie fragen dich nach Rauschmitteln und Glücksspiel: Sag: „In ihnen gibt es eine schwere Sünde und einen gewissen Nutzen für die Menschen. Aber ihre Sündhaftigkeit überwiegt bei weitem ihren Nutzen.“ Sie fragen dich auch, was als wohltätige Gabe zu geben ist: Sag: „Den Überschuss.“ GOTT verdeutlicht somit die Offenbarungen für euch, damit ihr nachsinnen könnt,",
+                    "220": "über dieses Leben und das Jenseits. Und sie fragen dich nach den Waisen: Sag: „Sie als rechtschaffene Personen aufzuziehen ist das Beste, was ihr für sie tun könnt. Wenn ihr ihren Besitz mit eurem vermischt, sollt ihr sie wie Familienangehörige behandeln.“ GOTT kennt die Rechtschaffenen und die Boshaften. Hätte GOTT gewollt, hätte Er euch härtere Regeln auferlegen können. GOTT ist der Allmächtige, der Allweise.",
                     "221": "Heiratet keine Götzendienerinnen, es sei denn, sie glauben; eine gläubige Frau ist besser als eine Götzendienerin, selbst wenn ihr sie mögt. Auch sollt ihr eure Töchter nicht götzendienerischen Männern zur Ehe geben, es sei denn, sie glauben. Ein gläubiger Mann ist besser als ein Götzendiener, selbst wenn ihr ihn mögt. Diese laden zur Hölle ein, während GOTT zum Paradies und zur Vergebung einlädt, wie Er will. Er verdeutlicht Seine Offenbarungen für die Menschen, damit sie es beherzigen können.",
                     "222": "Sie fragen dich nach der Menstruation: sag: „Sie ist schädlich; ihr sollt Geschlechtsverkehr mit den Frauen vermeiden während der Menstruation; nähert euch ihnen nicht, bis sie davon frei sind. Sobald sie davon frei sind, dürft ihr mit ihnen Geschlechtsverkehr haben in der von GOTT gestalteten Weise. GOTT liebt die reumütig Umkehrenden, und Er liebt diejenigen, die rein sind.“",
                     "223": "Eure Frauen sind die Trägerinnen eures Samens. So könnt ihr dieses Privileg genießen, wie auch immer ihr mögt, solange ihr die Rechtschaffenheit aufrechterhaltet. Ihr sollt GOTT achten, und wissen, dass ihr Ihm begegnen werdet. Gib gute Nachricht den Gläubigen.",
@@ -836,7 +836,7 @@
                     "239": "Unter ungewöhnlichen Umständen könnt ihr im Gehen oder Reiten beten. Sobald ihr in Sicherheit seid, sollt ihr GOTT gedenken, so wie Er euch lehrte, was ihr nie wusstet.",
                     "240": "Für diejenigen, die sterben und Ehefrauen hinterlassen, soll ein Testament ihren Ehefrauen Unterhalt für ein Jahr bereitstellen, sofern sie im selben Haushalt bleiben. Wenn sie fortgehen, begeht ihr keine Sünde, indem ihr sie tun lasst, was auch immer sie wünschen, solange Rechtschaffenheit aufrechterhalten wird. GOTT ist der Allmächtige, der Allweise.",
                     "241": "Auch die Geschiedenen sollen versorgt werden, in gerechter Weise. Dies ist eine Pflicht, die den Rechtschaffenen obliegt.",
-                    "242": "GOTT erklärt somit Seine Offenbarungen für euch, dass ihr verstehen könnt.",
+                    "242": "GOTT erklärt somit Seine Offenbarungen für euch, damit ihr verstehen könnt.",
                     "243": "Hast du diejenigen beachtet, die aus ihren Wohnhäusern flüchteten—obwohl sie zu Tausenden waren—den Tod fürchtend? GOTT sagte zu ihnen: „Sterbt“, dann belebte Er sie wieder. GOTT überschüttet die Menschen mit Seiner Gnade, doch die meisten Menschen sind undankbar."
                 },
                 "titles": {
@@ -929,8 +929,8 @@
                     "262": "Diejenigen, die ihr Geld in der Sache GOTT’es ausgeben, dann ihrer wohltätigen Gabe keine Beleidigung und keinen Schaden folgen lassen, werden ihre Belohnung von ihrem Herrn erhalten; sie haben nichts zu befürchten, noch werden sie trauern.",
                     "263": "Freundliche Worte und Mitgefühl sind besser als eine wohltätige Gabe, der Beleidigung folgt. GOTT ist der Reiche, der Nachsichtige.",
                     "264": "O ihr, die ihr glaubt, macht eure wohltätigen Gaben nicht zunichte durch das Zufügen von Vorwurf und Beleidigung, wie einer, der sein Geld ausgibt, um anzugeben, während er nicht an GOTT und den Jüngsten Tag glaubt. Sein Beispiel ist wie ein Felsen, bedeckt mit einer dünnen Schicht Erde; sobald ein starker Regen fällt, wäscht er die Erde ab und lässt ihn als einen nutzlosen Felsen zurück. Sie erlangen nichts aus ihren Bemühungen. GOTT leitet ungläubige Menschen nicht recht.",
-                    "265": "Das Beispiel derjenigen, die ihr Geld geben, GOTT’es Wohlgefallen suchend, aus aufrichtiger Überzeugung, ist das eines Gartens auf hohem fruchtbarem Boden; wenn schwerer Regen fällt, gibt er doppelt so viel Ackerfrucht. Wenn schwerer Regen nicht verfügbar ist, wird ein Nieselregen genügen. GOTT ist der Sehende all dessen, was ihr tut.",
-                    "266": "Wünscht irgendeiner von euch, einen Garten mit Palmbäumen und Trauben zu besitzen, mit fließenden Bächen und reichlichen Ackerfrüchten, den dann, gerade als er alt wird und während seine Kinder noch von ihm abhängig sind, eine Feuerkatastrophe trifft und seinen Garten verbrennt? GOTT verdeutlicht somit die Offenbarungen für euch, dass ihr nachsinnen könnt."
+                    "265": "Das Beispiel derjenigen, die ihr Geld geben, GOTT’es Wohlgefallen suchend, aus aufrichtiger Überzeugung, ist das eines Gartens auf hohem fruchtbarem Boden; wenn starker Regen fällt, gibt er doppelt so viel Ackerfrucht. Wenn starker Regen nicht verfügbar ist, wird ein Nieselregen genügen. GOTT ist der Sehende all dessen, was ihr tut.",
+                    "266": "Wünscht irgendeiner von euch, einen Garten mit Palmbäumen und Trauben zu besitzen, mit fließenden Bächen und reichlichen Ackerfrüchten, und dass dann, gerade als er alt wird und während seine Kinder noch von ihm abhängig sind, eine Feuerkatastrophe zuschlägt und seinen Garten verbrennt? GOTT verdeutlicht somit die Offenbarungen für euch, damit ihr nachsinnen könnt."
                 },
                 "titles": {
                     "259": "Lehre Über Den Tod*",
@@ -1132,7 +1132,7 @@
                     "40": "Er sagte: „Wie kann ich einen Jungen bekommen, wo ich doch so alt bin und meine Frau unfruchtbar ist?“ Er sagte: „GOTT tut, was auch immer Er will.“",
                     "41": "Er sagte: „Mein Herr, gib mir ein Zeichen.“ Er sagte: „Dein Zeichen ist, dass du drei Tage lang nicht zu den Menschen sprechen wirst, außer durch Zeichen. Gedenke deines Herrn häufig; und meditiere nachts und tags.“",
                     "42": "Die Engel sagten: „O Maria, GOTT hat dich erwählt und dich gereinigt. Er hat dich aus allen Frauen erwählt.",
-                    "43": "„O Maria, du sollst dich deinem Herrn ergeben, und dich niederwerfen und dich niederbeugen mit denjenigen, die sich niederbeugen.“",
+                    "43": "„O Maria, du sollst dich deinem Herrn ergeben und dich niederwerfen und dich verneigen mit denjenigen, die sich verneigen.“",
                     "44": "Dies ist Nachricht aus der Vergangenheit, die wir dir offenbaren. Du warst nicht dort, als sie ihre Lose zogen, um Marias Hüter auszuwählen. Du warst nicht anwesend, als sie miteinander stritten.",
                     "45": "Die Engel sagten: „O Maria, GOTT gibt dir gute Nachricht: ein Wort von Ihm, dessen Name ist ‚Der Messias, Jesus, Sohn Marias. Er wird in diesem Leben und im Jenseits herausragend sein und einer derjenigen sein, die Mir am nächsten stehen.‘",
                     "46": "„Er wird aus der Krippe zu den Menschen sprechen, ebenso wie als Erwachsener; er wird einer der Rechtschaffenen sein.“",
@@ -13866,7 +13866,7 @@
                     "45": "Wehe an jenem Tag den Ablehnern.",
                     "46": "Esst und genießt vorübergehend; ihr seid schuldig.",
                     "47": "Wehe an jenem Tag den Ablehnern.",
-                    "48": "Wenn ihnen gesagt wird: „Beugt euch nieder“, beugen sie sich nicht nieder.",
+                    "48": "Wenn ihnen gesagt wird: „Verneigt euch“, verneigen sie sich nicht.",
                     "49": "Wehe an jenem Tag den Ablehnern.",
                     "50": "Welchen Hadith außer diesem halten sie hoch?"
                 },
